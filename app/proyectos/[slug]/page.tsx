@@ -41,6 +41,13 @@ export default async function ProjectPage({
               <p data-page-eyebrow className="mb-6 text-sm uppercase tracking-[0.24em] text-violet">
                 {project.label}
               </p>
+              <div className="mb-6 flex flex-wrap gap-2">
+                {project.services.map((service) => (
+                  <span key={service} className="rounded-full border border-white/15 px-4 py-2 text-sm text-cream/70">
+                    {service}
+                  </span>
+                ))}
+              </div>
               <div className="overflow-hidden">
                 <h1 data-page-title className="max-w-4xl text-h1 leading-[0.95]">
                   {project.title}
@@ -65,31 +72,6 @@ export default async function ProjectPage({
                 <p className="mt-4 max-w-xs text-ink text-h4">{description}</p>
               </article>
             ))}
-          </div>
-        </div>
-      </section>
-
-      <section data-page-section className="border-y border-white/10 bg-surface-raised px-6 py-20 md:px-16 md:py-28 lg:px-8">
-        <div className="mx-auto grid max-w-6xl gap-14 md:grid-cols-[0.7fr_1.3fr] md:gap-24">
-          <div>
-            <p className="text-sm uppercase tracking-[0.24em] text-violet">El proyecto</p>
-            <h2 className="mt-5 text-h2 leading-none">{project.client}</h2>
-            <p className="mt-5 text-ink text-h5">{project.category}</p>
-          </div>
-          <div>
-            <p className="max-w-2xl text-h3 leading-tight text-cream">
-              {project.objective}
-            </p>
-            <div className="mt-10 flex flex-wrap gap-3">
-              {project.services.map((service) => (
-                <span
-                  key={service}
-                  className="rounded-full border border-white/15 px-4 py-2 text-sm text-cream/70"
-                >
-                  {service}
-                </span>
-              ))}
-            </div>
           </div>
         </div>
       </section>
@@ -126,6 +108,12 @@ export default async function ProjectPage({
               </p>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section data-page-section className="px-6 pb-20 md:px-16 md:pb-32 lg:px-8">
+        <div className="mx-auto max-w-6xl border-t border-white/10 pt-12 md:pt-16">
+          <p className="max-w-3xl text-h3 leading-tight text-cream">{project.objective}</p>
         </div>
       </section>
 

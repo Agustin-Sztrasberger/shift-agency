@@ -100,6 +100,13 @@ export function ProjectModal({ project, onClose }: { project: Project | null; on
                         <motion.p variants={rise} className="mb-6 text-sm uppercase tracking-[0.24em] text-violet">
                           {project.label}
                         </motion.p>
+                        <motion.div variants={rise} className="mb-6 flex flex-wrap gap-2">
+                          {project.services.map((service) => (
+                            <span key={service} className="rounded-full border border-white/15 px-4 py-2 text-sm text-cream/70">
+                              {service}
+                            </span>
+                          ))}
+                        </motion.div>
                         <div className="overflow-hidden pb-[0.12em]">
                           <motion.h2
                             id="project-modal-title"
@@ -131,27 +138,6 @@ export function ProjectModal({ project, onClose }: { project: Project | null; on
                   </div>
                 </section>
 
-                <motion.section variants={rise} className="border-y border-white/10 bg-surface-raised px-6 py-16 md:px-16 md:py-24 lg:px-8">
-                  <div className="mx-auto grid max-w-6xl gap-12 md:grid-cols-[0.7fr_1.3fr] md:gap-24">
-                    <div>
-                      <p className="text-sm uppercase tracking-[0.24em] text-violet">El proyecto</p>
-                      <h3 className="mt-5 text-h2 leading-none">{project.client}</h3>
-                      <p className="mt-5 text-h5 text-ink">{project.category}</p>
-                    </div>
-                    <div>
-                      <p className="max-w-2xl text-h3 leading-tight text-cream">{project.objective}</p>
-                      <div className="mt-10 flex flex-wrap gap-3">
-                        {project.services.map((service) => (
-                          <span key={service} className="rounded-full border border-white/15 px-4 py-2 text-sm text-cream/70">
-                            {service}
-                          </span>
-                        ))}
-                      </div>
-                    </div>
-                  </div>
-                </motion.section>
-
-
                 <section className="px-6 py-16 md:px-16 md:py-24 lg:px-8">
                   <div className="mx-auto flex max-w-6xl flex-col gap-6 md:gap-8">
                     <motion.div variants={rise} className="overflow-hidden rounded-xl bg-surface-raised">
@@ -171,6 +157,12 @@ export function ProjectModal({ project, onClose }: { project: Project | null; on
                     ))}
                   </div>
                 </section>
+
+                <motion.section variants={rise} className="px-6 pb-16 md:px-16 md:pb-24 lg:px-8">
+                  <div className="mx-auto max-w-6xl border-t border-white/10 pt-12 md:pt-16">
+                    <p className="max-w-3xl text-h3 leading-tight text-cream">{project.objective}</p>
+                  </div>
+                </motion.section>
 
                 <motion.section variants={rise} className="bg-surface-raised px-6 py-16 md:px-16 md:py-24 lg:px-8">
                   <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-8 md:flex-row md:items-end">
