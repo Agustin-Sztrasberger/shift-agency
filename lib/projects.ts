@@ -88,15 +88,15 @@ export const projectDetails = {
     title: "Marca, diseño, redes y filmación",
     client: "ABRE Desarrollos",
     category: "Desarrolladora",
-    thumbnail: "/images/proyectos/abre-aerea.webp",
-    cover: "/images/proyectos/abre-aerea.webp",
+    thumbnail: "/images/proyectos/abre-portada.webp",
+    cover: "/images/proyectos/abre-portada.webp",
     intro:
       "Acompañamos a ABRE Desarrollos en el día a día de su marca: desde las piezas de cada desarrollo hasta las redes y la filmación.",
     objective:
       "Que cada desarrollo de ABRE, de la obra a la pantalla, se comunique con la misma identidad.",
     services: ["Mantenimiento de marca", "Diseño", "Redes Sociales", "Filmación"],
     gallery: [
-      { src: "/images/proyectos/abre-cartel.webp", alt: "Cartel de obra de ABRE Coronel Díaz: Vivir Boutique en Palermo", width: 2000, height: 1125 },
+      { src: "/images/proyectos/abre-aerea.webp", alt: "Vista aérea de la calle con el cartel de obra de ABRE Coronel Díaz", width: 2000, height: 1125 },
     ] as GalleryImage[],
     metrics: [
       ["01", "Objetivo", "Sostener una marca reconocible en cada desarrollo y en cada canal."],
