@@ -51,13 +51,20 @@ export default async function ProjectPage({
               {project.intro}
             </p>
           </div>
+        </div>
+      </section>
 
-          <div data-page-media className="mt-16 overflow-hidden rounded-lg bg-surface-raised md:mt-24">
-            <img
-              src={project.cover}
-              alt={`Vista previa de ${project.title}`}
-              className="aspect-[16/10] h-full w-full object-cover"
-            />
+      <section data-page-section className="px-6 pb-20 md:px-16 md:pb-28 lg:px-8">
+        <div className="mx-auto max-w-6xl">
+          <div className="grid gap-8 lg:grid-cols-3">
+            {project.metrics.map(([number, heading, description]) => (
+              <article key={number} className="border-t border-white/20 pt-5">
+                {/* Número arriba y título debajo: así un título largo ("Planificación") no pisa la columna de al lado */}
+                <p className="spacegrotesk-bold text-h5 text-violet">{number}</p>
+                <h2 className="mt-3 min-w-0 break-words text-h3 leading-tight">{heading}</h2>
+                <p className="mt-4 max-w-xs text-ink text-h4">{description}</p>
+              </article>
+            ))}
           </div>
         </div>
       </section>
@@ -87,9 +94,15 @@ export default async function ProjectPage({
         </div>
       </section>
 
-      {project.gallery.length > 0 && (
-        <section data-page-section className="px-6 pt-20 md:px-16 md:pt-28 lg:px-8">
-          <div className="mx-auto flex max-w-6xl flex-col gap-6 md:gap-8">
+      <section data-page-section className="px-6 py-20 md:px-16 md:py-32 lg:px-8">
+        <div className="mx-auto flex max-w-6xl flex-col gap-6 md:gap-8">
+          <div data-page-media className="overflow-hidden rounded-xl bg-surface-raised">
+            <img
+              src={project.cover}
+              alt={`Vista previa de ${project.title}`}
+              className="aspect-[16/10] h-full w-full object-cover"
+            />
+          </div>
             {project.gallery.map((image) => (
               <img
                 key={image.src}
@@ -101,24 +114,7 @@ export default async function ProjectPage({
                 className="h-auto w-full rounded-xl bg-surface-raised"
               />
             ))}
-          </div>
-        </section>
-      )}
-
-      <section data-page-section className="px-6 py-20 md:px-16 md:py-32 lg:px-8">
-        <div className="mx-auto max-w-6xl">
-          <div className="grid gap-8 lg:grid-cols-3">
-            {project.metrics.map(([number, heading, description]) => (
-              <article key={number} className="border-t border-white/20 pt-5">
-                {/* Número arriba y título debajo: así un título largo ("Planificación") no pisa la columna de al lado */}
-                <p className="spacegrotesk-bold text-h5 text-violet">{number}</p>
-                <h2 className="mt-3 min-w-0 break-words text-h3 leading-tight">{heading}</h2>
-                <p className="mt-4 max-w-xs text-ink text-h4">{description}</p>
-              </article>
-            ))}
-          </div>
-
-          <div className="mt-20 grid gap-6 md:mt-28 md:grid-cols-[1.35fr_0.65fr]">
+          <div className="mt-14 grid gap-6 md:mt-20 md:grid-cols-[1.35fr_0.65fr]">
             <img
               src={project.thumbnail}
               alt="Detalle visual del proyecto"

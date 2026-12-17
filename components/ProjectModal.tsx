@@ -115,9 +115,19 @@ export function ProjectModal({ project, onClose }: { project: Project | null; on
                       </motion.p>
                     </div>
 
-                    <motion.div variants={rise} className="mt-14 overflow-hidden rounded-lg bg-surface-raised md:mt-20">
-                      <img src={project.cover} alt={`${project.client}: ${project.title}`} className="aspect-[16/10] h-full w-full object-cover" />
-                    </motion.div>
+                  </div>
+                </section>
+
+                <section className="px-6 pb-16 md:px-16 md:pb-24 lg:px-8">
+                  <div className="mx-auto grid max-w-6xl gap-8 lg:grid-cols-3">
+                    {project.metrics.map(([number, heading, description]) => (
+                      <motion.article variants={rise} key={number} className="border-t border-white/20 pt-5">
+                        {/* Número arriba y título debajo: así un título largo ("Planificación") no pisa la columna de al lado */}
+                        <p className="spacegrotesk-bold text-h5 text-violet">{number}</p>
+                        <h4 className="mt-3 min-w-0 break-words text-h3 leading-tight">{heading}</h4>
+                        <p className="mt-4 max-w-xs text-h4 text-ink">{description}</p>
+                      </motion.article>
+                    ))}
                   </div>
                 </section>
 
@@ -141,34 +151,23 @@ export function ProjectModal({ project, onClose }: { project: Project | null; on
                   </div>
                 </motion.section>
 
-                {project.gallery.length > 0 && (
-                  <section className="px-6 pt-16 md:px-16 md:pt-24 lg:px-8">
-                    <div className="mx-auto flex max-w-6xl flex-col gap-6 md:gap-8">
-                      {project.gallery.map((image) => (
-                        <motion.img
-                          variants={rise}
-                          key={image.src}
-                          src={image.src}
-                          alt={image.alt}
-                          width={image.width}
-                          height={image.height}
-                          loading="lazy"
-                          className="h-auto w-full rounded-xl bg-surface-raised"
-                        />
-                      ))}
-                    </div>
-                  </section>
-                )}
 
                 <section className="px-6 py-16 md:px-16 md:py-24 lg:px-8">
-                  <div className="mx-auto grid max-w-6xl gap-8 lg:grid-cols-3">
-                    {project.metrics.map(([number, heading, description]) => (
-                      <motion.article variants={rise} key={number} className="border-t border-white/20 pt-5">
-                        {/* Número arriba y título debajo: así un título largo ("Planificación") no pisa la columna de al lado */}
-                        <p className="spacegrotesk-bold text-h5 text-violet">{number}</p>
-                        <h4 className="mt-3 min-w-0 break-words text-h3 leading-tight">{heading}</h4>
-                        <p className="mt-4 max-w-xs text-h4 text-ink">{description}</p>
-                      </motion.article>
+                  <div className="mx-auto flex max-w-6xl flex-col gap-6 md:gap-8">
+                    <motion.div variants={rise} className="overflow-hidden rounded-xl bg-surface-raised">
+                      <img src={project.cover} alt={`${project.client}: ${project.title}`} className="aspect-[16/10] h-full w-full object-cover" />
+                    </motion.div>
+                    {project.gallery.map((image) => (
+                      <motion.img
+                        variants={rise}
+                        key={image.src}
+                        src={image.src}
+                        alt={image.alt}
+                        width={image.width}
+                        height={image.height}
+                        loading="lazy"
+                        className="h-auto w-full rounded-xl bg-surface-raised"
+                      />
                     ))}
                   </div>
                 </section>
