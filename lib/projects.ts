@@ -26,8 +26,27 @@ export const projectDetails = {
       ["03", "Resultado", "Una identidad consistente entre la marca, el sitio y el propio software."],
     ],
   },
-  "diseno-web": {
+  "del-toro": {
     label: "Caso de estudio 02",
+    title: "Sitio web, brochure y redes",
+    client: "Del Toro Propiedades",
+    category: "Inmobiliaria",
+    thumbnail: "/images/proyectos/del-toro-brochure.webp",
+    cover: "/images/proyectos/del-toro-brochure.webp",
+    intro:
+      "Un sitio nuevo, piezas impresas y redes con una misma voz, para que cada propiedad y cada desarrollo se presenten como merecen.",
+    objective:
+      "Renovar la presencia de Del Toro Propiedades: una web propia para mostrar y consultar propiedades, un brochure para sus desarrollos y contenido para redes que sostenga la marca todos los meses.",
+    services: ["Diseño Web", "Brochure", "Diseño Gráfico", "Redes Sociales"],
+    gallery: [] as GalleryImage[],
+    metrics: [
+      ["01", "Objetivo", "Que la marca se vea igual de sólida en la web, en papel y en redes."],
+      ["02", "Planificación", "Un sitio pensado para llegar a la consulta y piezas que presentan cada desarrollo, como Bull Canning."],
+      ["03", "Resultado", "Una inmobiliaria con una imagen coherente en cada punto de contacto."],
+    ],
+  },
+  "diseno-web": {
+    label: "Caso de estudio 03",
     title: "Diseño Web",
     client: "Embassy Zona Franca",
     category: "Logística",
@@ -46,7 +65,7 @@ export const projectDetails = {
     ],
   },
   rebranding: {
-    label: "Caso de estudio 03",
+    label: "Caso de estudio 04",
     title: "Rebranding",
     client: "Bashem Realty",
     category: "Inmobiliaria",
@@ -65,7 +84,7 @@ export const projectDetails = {
     ],
   },
   "creacion-de-contenido": {
-    label: "Caso de estudio 04",
+    label: "Caso de estudio 05",
     title: "Creación de contenido",
     client: "ABRE Desarrollos",
     category: "Desarrolladora",
