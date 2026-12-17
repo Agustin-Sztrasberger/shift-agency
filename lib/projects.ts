@@ -85,21 +85,23 @@ export const projectDetails = {
   },
   "creacion-de-contenido": {
     label: "Caso de estudio 05",
-    title: "Creación de contenido",
+    title: "Marca, diseño, redes y filmación",
     client: "ABRE Desarrollos",
     category: "Desarrolladora",
-    thumbnail: "/images/thumbnail.png",
-    cover: "/images/thumbnail.png",
+    thumbnail: "/images/proyectos/abre-aerea.webp",
+    cover: "/images/proyectos/abre-aerea.webp",
     intro:
-      "Contenido con intención: piezas que detienen el scroll y construyen una relación real con la audiencia.",
+      "Acompañamos a ABRE Desarrollos en el día a día de su marca: desde las piezas de cada desarrollo hasta las redes y la filmación.",
     objective:
-      "Crear un universo de contenidos reconocible, flexible y alineado con los objetivos de comunicación.",
-    services: ["Concepto", "Producción", "Social Media"],
-    gallery: [] as GalleryImage[],
+      "Que cada desarrollo de ABRE, de la obra a la pantalla, se comunique con la misma identidad.",
+    services: ["Mantenimiento de marca", "Diseño", "Redes Sociales", "Filmación"],
+    gallery: [
+      { src: "/images/proyectos/abre-cartel.webp", alt: "Cartel de obra de ABRE Coronel Díaz: Vivir Boutique en Palermo", width: 2000, height: 1125 },
+    ] as GalleryImage[],
     metrics: [
-      ["01", "Objetivo", "Comunicar con claridad y personalidad."],
-      ["02", "Planificación", "Un sistema de piezas pensado para cada canal."],
-      ["03", "Resultado", "Más consistencia y más oportunidades de conexión."],
+      ["01", "Objetivo", "Sostener una marca reconocible en cada desarrollo y en cada canal."],
+      ["02", "Planificación", "Diseño de piezas, como el cartel de obra de ABRE Coronel Díaz, redes mensuales y filmaciones."],
+      ["03", "Resultado", "Una desarrolladora que se ve igual de sólida en la calle y en las redes."],
     ],
   },
 } as const;
